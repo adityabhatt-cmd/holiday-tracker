@@ -1,18 +1,41 @@
-# Holiday tracker
+<p align="center">
+  <a href="https://holiday-tracker-bglx.onrender.com/"><img src="docs/banner.svg" alt="Holiday tracker: know how many days you have left, and let the team know when you are away" width="100%"></a>
+</p>
 
-Know how many holidays you have left, and let your team know when you are away. Works on phone and laptop.
+<p align="center">
+  <a href="https://holiday-tracker-bglx.onrender.com/"><img src="https://img.shields.io/badge/Open_the_app-F7A900?style=for-the-badge" alt="Open the app"></a>
+  <a href="https://adityabhatt-cmd.github.io/holiday-tracker/"><img src="https://img.shields.io/badge/Try_the_demo-3F4BD1?style=for-the-badge" alt="Try the demo"></a>
+</p>
 
-**[Open the app](https://holiday-tracker-bglx.onrender.com/)** (team members only, you need the team code) | **[Try the demo](https://adityabhatt-cmd.github.io/holiday-tracker/)** (made-up people, no sign-in)
+<p align="center">
+  <a href="https://github.com/adityabhatt-cmd/holiday-tracker/actions/workflows/ci.yml"><img src="https://github.com/adityabhatt-cmd/holiday-tracker/actions/workflows/ci.yml/badge.svg" alt="Test status"></a>
+  <img src="https://img.shields.io/badge/React-23235B?logo=react" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-1F7A5C?logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/MongoDB-116149?logo=mongodb&logoColor=white" alt="MongoDB">
+</p>
 
-[![Test](https://github.com/adityabhatt-cmd/holiday-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/adityabhatt-cmd/holiday-tracker/actions/workflows/ci.yml)
+The app is for team members, who need the team code. The demo is open to anyone, with made-up people and no sign-in.
 
-![My holidays on a laptop](docs/screenshots/laptop.png)
+## See it work
 
-| Sign in | My holidays | Team | Settings |
-|---|---|---|---|
-| ![Sign in](docs/screenshots/sign-in.png) | ![My holidays](docs/screenshots/my-holidays.png) | ![Team](docs/screenshots/team.png) | ![Settings](docs/screenshots/settings.png) |
+<table>
+<tr>
+<td width="320"><img src="docs/screenshots/demo.gif" alt="Adding a holiday, seeing the days left change, and approving a teammate's request" width="300"></td>
+<td>
 
-The people in the screenshots are made up.
+**1. Join.** Open the app and tap **I am new here, create an account**. Enter your name, email, a password and the team code.
+
+**2. Set your quota.** In **Settings**, enter your days per year, days per month, or both.
+
+**3. Add a holiday.** Pick the first and last day, and tap **Add holiday**. Your days left update straight away.
+
+**4. Check the team.** See who is away next, and answer requests if someone chose you as their approver.
+
+The app is on a free plan, so the first open after a quiet time can take about a minute.
+
+</td>
+</tr>
+</table>
 
 ## What it does
 
@@ -24,13 +47,15 @@ The people in the screenshots are made up.
 - **Team page:** who is away now and next, and everyone's days left.
 - **Slack (optional):** posts "Meera Nair is on holiday from 14 Jan to 15 Jan 2027." once a webhook is added.
 
-## How to use it
+## Screenshots
 
-1. Open the app and tap **I am new here, create an account**. Enter your name, email, a password and the team code.
-2. In **Settings**, set your quota.
-3. In **My holidays**, pick the first and last day, and tap **Add holiday**.
+![My holidays on a laptop](docs/screenshots/laptop.png)
 
-The app is on a free plan, so the first open after a quiet time can take about a minute.
+| Sign in | My holidays | Team | Settings |
+|---|---|---|---|
+| ![Sign in](docs/screenshots/sign-in.png) | ![My holidays](docs/screenshots/my-holidays.png) | ![Team](docs/screenshots/team.png) | ![Settings](docs/screenshots/settings.png) |
+
+The people in the screenshots are made up.
 
 ## Built with
 

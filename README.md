@@ -35,7 +35,7 @@ Keep these in the host's settings. Never commit them.
 
 ## Turn on Slack
 
-Create a Slack app at https://api.slack.com/apps, turn on Incoming Webhooks, add one for the team channel, and put its address in `SLACK_WEBHOOK_URL`. A workspace owner may need to approve the app. The message holds only the name and dates.
+Create a Slack app at https://api.slack.com/apps, turn on Incoming Webhooks, add one for the team channel, and add its address as `SLACK_WEBHOOK_URL` in Render under Environment. A workspace owner may need to approve the app. The message holds only the name and dates.
 
 ## Known limits
 

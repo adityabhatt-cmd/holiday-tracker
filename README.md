@@ -18,10 +18,9 @@ The app is for team members, who need the team code. The demo is open to anyone,
 
 ## See it work
 
-<table>
-<tr>
-<td width="320"><img src="docs/screenshots/demo.gif" alt="Adding a holiday, seeing the days left change, and approving a teammate's request" width="300"></td>
-<td>
+<p align="center">
+  <img src="docs/screenshots/demo.gif" alt="Adding a holiday, seeing the days left change, and approving a teammate's request" width="300">
+</p>
 
 **1. Join.** Open the app and tap **I am new here, create an account**. Enter your name, email, a password and the team code.
 
@@ -32,10 +31,6 @@ The app is for team members, who need the team code. The demo is open to anyone,
 **4. Check the team.** See who is away next, and answer requests if someone chose you as their approver.
 
 The app is on a free plan, so the first open after a quiet time can take about a minute.
-
-</td>
-</tr>
-</table>
 
 ## What it does
 

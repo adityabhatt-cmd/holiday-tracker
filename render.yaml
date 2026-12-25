@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: holiday-tracker
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: NODE_ENV
+        value: production
+      - key: TIME_ZONE
+        value: Asia/Kolkata
+      - key: MONGODB_URI
+        sync: false
+      - key: TEAM_CODE
+        sync: false
+      - key: SLACK_WEBHOOK_URL
+        sync: false

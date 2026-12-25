@@ -1,10 +1,40 @@
 # Holiday tracker
 
-Each person sets a yearly quota, a monthly quota, or both. They add a holiday, the app shows what is left, and Slack gets a message with the dates. Approval is off unless a person turns it on and picks a teammate.
+Know how many holidays you have left, and let your team know when you are away. Works on phone and laptop.
 
-Demo with made-up people: https://adityabhatt-cmd.github.io/holiday-tracker/ (built from `docs/`).
+**[Open the app](https://holiday-tracker-bglx.onrender.com/)** (team members only, you need the team code) | **[Try the demo](https://adityabhatt-cmd.github.io/holiday-tracker/)** (made-up people, no sign-in)
 
-Web app for phone and laptop: React, Node.js (Express), MongoDB.
+[![Test](https://github.com/adityabhatt-cmd/holiday-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/adityabhatt-cmd/holiday-tracker/actions/workflows/ci.yml)
+
+![My holidays on a laptop](docs/screenshots/laptop.png)
+
+| Sign in | My holidays | Team | Settings |
+|---|---|---|---|
+| ![Sign in](docs/screenshots/sign-in.png) | ![My holidays](docs/screenshots/my-holidays.png) | ![Team](docs/screenshots/team.png) | ![Settings](docs/screenshots/settings.png) |
+
+The people in the screenshots are made up.
+
+## What it does
+
+- **Your own quota:** set days per year, days per month, or both.
+- **Days left:** add a holiday, and the app updates what is left this month and this year. Half days work too.
+- **A warning, not a block:** going over your quota shows a warning, and you can still add the holiday.
+- **Days off are free:** weekends and office holidays use no quota. You can count Saturday as a working day.
+- **Optional approval:** off by default. Turn it on for yourself and choose the teammate who approves.
+- **Team page:** who is away now and next, and everyone's days left.
+- **Slack (optional):** posts "Meera Nair is on holiday from 14 Jan to 15 Jan 2027." once a webhook is added.
+
+## How to use it
+
+1. Open the app and tap **I am new here, create an account**. Enter your name, email, a password and the team code.
+2. In **Settings**, set your quota.
+3. In **My holidays**, pick the first and last day, and tap **Add holiday**.
+
+The app is on a free plan, so the first open after a quiet time can take about a minute.
+
+## Built with
+
+React and Vite for the pages, Node.js and Express for the server, MongoDB Atlas for the data, and Render for hosting. GitHub Actions runs the tests on every push. The demo page is published from `docs/`; after changing the app, run `npm run build:demo` and copy `dist-demo/index.html` to `docs/index.html`.
 
 ## Run it
 
@@ -16,7 +46,7 @@ npm run build
 MONGODB_URI="mongodb://..." TEAM_CODE="pick-a-code" npm start
 ```
 
-Open http://localhost:3000. `npm test` runs the tests. `npm run build:demo` makes `dist-demo/index.html`, a demo (copy it to `docs/index.html` to update the public one) with made-up people that needs no server.
+Open http://localhost:3000. `npm test` runs the tests.
 
 ## Settings
 

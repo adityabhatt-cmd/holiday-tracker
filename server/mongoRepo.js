@@ -1,3 +1,10 @@
+/** Puts the password where Atlas leaves "<db_password>" in its connection string. */
+export function mongoUri(uri, password) {
+  const full = uri.trim().replace('<db_password>', () => encodeURIComponent((password ?? '').trim()));
+  if (uri.includes('<db_password>') && !password?.trim()) throw new Error('Set MONGODB_PASSWORD.');
+  return full;
+}
+
 export function mongoRepo(db) {
   return {
     find: (c, q) => db.collection(c).find(q, { projection: { _id: 0 } }).toArray(),

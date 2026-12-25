@@ -23,6 +23,7 @@ Open http://localhost:3000. `npm test` runs the tests. `npm run build:demo` make
 | Name | What it is |
 |---|---|
 | `MONGODB_URI` | Database address, from MongoDB Atlas |
+| `MONGODB_PASSWORD` | The database user's password. The app puts it where `MONGODB_URI` says `<db_password>` |
 | `TEAM_CODE` | People type this to create an account. Share it only with the team, and make it hard to guess |
 | `SLACK_WEBHOOK_URL` | Optional. Without it, nothing is posted |
 | `TIME_ZONE` | Optional, `Asia/Kolkata` by default |
@@ -32,7 +33,7 @@ Keep these in the host's settings. Never commit them.
 ## Host it
 
 1. **MongoDB Atlas:** an existing cluster is fine. The app only uses a database called `holiday-tracker-db` and creates it on first start. Add a database user whose only privilege is `readWrite` on `holiday-tracker-db`, so it can't reach other apps' data. In Network Access, add Render's outbound addresses if they aren't there. Don't remove existing entries. Copy the connection string.
-2. **Render:** New, Blueprint, choose this repo. `render.yaml` fills in the rest. Enter `MONGODB_URI` and `TEAM_CODE` when asked.
+2. **Render:** New, Blueprint, choose this repo. `render.yaml` fills in the rest. Enter `MONGODB_URI`, `MONGODB_PASSWORD` and `TEAM_CODE` when asked.
 3. Open the link Render gives you, create your account, and send the team the link and the team code.
 
 ## Turn on Slack

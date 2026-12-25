@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { MongoClient } from 'mongodb';
 import { createApp } from '../server/app.js';
 import { memoryRepo } from '../shared/memoryRepo.js';
-import { mongoRepo, prepareIndexes } from '../server/mongoRepo.js';
+import { mongoRepo, mongoUri, prepareIndexes } from '../server/mongoRepo.js';
 import { slackNotifier } from '../server/slack.js';
 
 const uri = process.env.TEST_MONGODB_URI;
@@ -105,4 +105,10 @@ test('login tries are limited', async (t) => {
 test('a Slack failure is reported, not thrown', async () => {
   assert.equal(await slackNotifier('http://127.0.0.1:1/')('hi'), 'failed');
   assert.equal(await slackNotifier('')('hi'), 'off');
+});
+
+test('the database password is placed in the connection string', () => {
+  assert.equal(mongoUri(' mongodb+srv://u:<db_password>@h/ ', ' a$&/b '), 'mongodb+srv://u:a%24%26%2Fb@h/');
+  assert.equal(mongoUri('mongodb://localhost', undefined), 'mongodb://localhost');
+  assert.throws(() => mongoUri('mongodb+srv://u:<db_password>@h/', ''), /MONGODB_PASSWORD/);
 });

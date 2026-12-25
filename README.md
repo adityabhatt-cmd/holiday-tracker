@@ -2,6 +2,8 @@
 
 Each person sets a yearly quota, a monthly quota, or both. They add a holiday, the app shows what is left, and Slack gets a message with the dates. Approval is off unless a person turns it on and picks a teammate.
 
+Demo with made-up people: https://adityabhatt-cmd.github.io/holiday-tracker/ (built from `docs/`).
+
 Web app for phone and laptop: React, Node.js (Express), MongoDB.
 
 ## Run it
@@ -14,7 +16,7 @@ npm run build
 MONGODB_URI="mongodb://..." TEAM_CODE="pick-a-code" npm start
 ```
 
-Open http://localhost:3000. `npm test` runs the tests. `npm run build:demo` makes `dist-demo/index.html`, a demo with made-up people that needs no server.
+Open http://localhost:3000. `npm test` runs the tests. `npm run build:demo` makes `dist-demo/index.html`, a demo (copy it to `docs/index.html` to update the public one) with made-up people that needs no server.
 
 ## Settings
 

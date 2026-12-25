@@ -1,0 +1,39 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      mongo:
+        image: mongo:8
+        ports: ['27017:27017']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Test with a real MongoDB
+        run: npm test
+        env:
+          TEST_MONGODB_URI: mongodb://localhost:27017
+      - run: npm run build
+      # GitHub Pages publishes docs/ on every push to main.
+      - name: Check that the public demo matches the code
+        run: |
+          npm run build:demo
+          cmp dist-demo/index.html docs/index.html || {
+            echo "::error::Run 'npm run build:demo && cp dist-demo/index.html docs/index.html' and commit it."
+            exit 1
+          }

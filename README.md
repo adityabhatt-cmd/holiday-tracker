@@ -31,7 +31,7 @@ Keep these in the host's settings. Never commit them.
 
 ## Host it
 
-1. **MongoDB Atlas:** an existing cluster is fine. The app only uses a database called `holiday-tracker` and creates it on first start. Add a database user whose only privilege is `readWrite` on `holiday-tracker`, so it can't reach other apps' data. In Network Access, add Render's outbound addresses if they aren't there. Don't remove existing entries. Copy the connection string.
+1. **MongoDB Atlas:** an existing cluster is fine. The app only uses a database called `holiday-tracker-db` and creates it on first start. Add a database user whose only privilege is `readWrite` on `holiday-tracker-db`, so it can't reach other apps' data. In Network Access, add Render's outbound addresses if they aren't there. Don't remove existing entries. Copy the connection string.
 2. **Render:** New, Blueprint, choose this repo. `render.yaml` fills in the rest. Enter `MONGODB_URI` and `TEAM_CODE` when asked.
 3. Open the link Render gives you, create your account, and send the team the link and the team code.
 

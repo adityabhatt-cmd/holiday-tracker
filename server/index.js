@@ -10,7 +10,7 @@ if (!MONGODB_URI || !TEAM_CODE) {
 }
 
 const client = await new MongoClient(MONGODB_URI).connect();
-const db = client.db('holiday-tracker');
+const db = client.db('holiday-tracker-db');
 await prepareIndexes(db);
 createApp({
   repo: mongoRepo(db),
